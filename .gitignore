@@ -9,4 +9,5 @@ dist
 
 venv*
 .pytest_cache
-.vscode
+config.bat
+node_modules
